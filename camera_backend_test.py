@@ -1,8 +1,6 @@
 import cv2
 import numpy as np
 
-import utils.transport
-import utils.session
 print("Testing different camera backends...\n")
 
 # List of backends to try
